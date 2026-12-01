@@ -1,3 +1,4 @@
+# (c) MARKETCONF 2026
 index_symbols <- c("US1YI",
                    "USVI",
                    "USBODI",

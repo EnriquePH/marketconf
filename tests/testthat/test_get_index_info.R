@@ -1,3 +1,4 @@
+# (c) MARKETCONF 2026
 test_that("get_index_info returns one string per symbol", {
   for (index_symbol in US_confidence_indices()$Symbol) {
     info <- get_index_info(index_symbol)

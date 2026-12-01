@@ -1,3 +1,4 @@
+# (c) MARKETCONF 2026
 #  ----------------------------------------------------------------------------
 #  marketconf PACKAGE
 #  Stock Market Confidence Indices in R
