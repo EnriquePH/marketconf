@@ -7,3 +7,6 @@ inst/doc
 vignettes/*.html
 vignettes/*.R
 docs
+
+# Vignettes as PDF (make pdf): local copies only
+/pdf/
