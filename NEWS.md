@@ -1,5 +1,7 @@
 # marketconf 1.0.2
 
+* The sources follow REUSE 3.3: SPDX headers with the holder of `LICENSE`,
+  `LICENSES/` and `REUSE.toml`; the lint workflow runs `reuse lint`.
 * First CRAN submission.
 * `get_index()` now fails gracefully: if the data cannot be downloaded it shows
   an informative message and returns `NULL` invisibly.

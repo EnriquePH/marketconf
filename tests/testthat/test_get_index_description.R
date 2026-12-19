@@ -1,4 +1,5 @@
-# (c) MARKETCONF 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2018 Enrique Pérez Herrero
 index_symbols <- c("US1YI",
                    "USVI",
                    "USBODI",

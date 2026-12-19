@@ -12,3 +12,5 @@
 ^pkgdown$
 ^cran-comments\.md$
 ^pdf$
+^REUSE\.toml$
+^LICENSES$
