@@ -30,6 +30,11 @@ jobs:
           - {os: ubuntu-latest, r: 'devel', http-user-agent: 'release'}
           - {os: ubuntu-latest, r: 'release'}
           - {os: ubuntu-latest, r: 'oldrel-1'}
+        # Forgejo has no macOS or Windows runner: only GitHub runs those jobs.
+        exclude: >-
+          ${{ fromJSON(github.server_url == 'https://github.com' && '[]'
+          || '[{"config": {"os": "macos-latest", "r": "release"}},
+          {"config": {"os": "windows-latest", "r": "release"}}]') }}
 
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
